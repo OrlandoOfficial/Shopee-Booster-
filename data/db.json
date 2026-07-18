@@ -1,0 +1,306 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "passwordHash": "aa6bb8766a1fd604baaa7424396ed39c8a93eb46e5e7e6c35ecb394af7b0854f",
+      "email": "Admin@gmail.com",
+      "whatsapp": "085742900949",
+      "role": "admin",
+      "balance": 0,
+      "referralCode": "SLBADMIN",
+      "referredBy": null,
+      "referralBalance": 0,
+      "vipMember": {
+        "type": "Regular",
+        "expiresAt": null
+      },
+      "createdAt": "2026-07-18T16:39:35.081Z",
+      "isDefaultAdminChanged": false
+    },
+    {
+      "id": "user_sample",
+      "username": "shopeeseller",
+      "passwordHash": "bc5848f227cc161eb5f68dfe98cb13110a9c843ce69e953a88107d865583d397",
+      "email": "seller@gmail.com",
+      "whatsapp": "081234567890",
+      "role": "user",
+      "balance": 250000,
+      "referralCode": "SELLEROK",
+      "referredBy": null,
+      "referralBalance": 75000,
+      "vipMember": {
+        "type": "Gold",
+        "expiresAt": "2026-08-12T16:39:35.081Z"
+      },
+      "createdAt": "2026-07-13T16:39:35.081Z",
+      "isDefaultAdminChanged": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "SLB-10001",
+      "userId": "user_sample",
+      "usernameShopee": "shopee_boutique",
+      "liveLink": "https://live.shopee.co.id/share?from=live&session=9382103&viewer=12",
+      "views": 500,
+      "duration": 60,
+      "notes": "Tolong kirim viewers yang interaktif",
+      "viewPrice": 190000,
+      "durationPrice": 7000,
+      "discountApplied": 50,
+      "voucherDiscount": 0,
+      "adminFee": 2000,
+      "totalPayment": 100500,
+      "paymentMethod": "saldo",
+      "status": "Selesai",
+      "createdAt": "2026-07-16T16:39:35.081Z"
+    },
+    {
+      "id": "SLB-10002",
+      "userId": "user_sample",
+      "usernameShopee": "shopee_boutique",
+      "liveLink": "https://live.shopee.co.id/share?from=live&session=9382103&viewer=12",
+      "views": 100,
+      "duration": 30,
+      "notes": "",
+      "viewPrice": 70000,
+      "durationPrice": 5000,
+      "discountApplied": 50,
+      "voucherDiscount": 5000,
+      "adminFee": 2000,
+      "totalPayment": 34500,
+      "paymentMethod": "qris",
+      "status": "Sedang Diproses",
+      "createdAt": "2026-07-18T16:39:35.081Z"
+    }
+  ],
+  "topups": [
+    {
+      "id": "TP-101",
+      "userId": "user_sample",
+      "amount": 250000,
+      "status": "Sukses",
+      "createdAt": "2026-07-14T16:39:35.081Z"
+    }
+  ],
+  "vipRequests": [],
+  "withdraws": [
+    {
+      "id": "WD-201",
+      "userId": "user_sample",
+      "amount": 50000,
+      "bankName": "BCA",
+      "accountNumber": "847291039",
+      "accountName": "Ahmad Shopee",
+      "status": "Sukses",
+      "createdAt": "2026-07-17T16:39:35.081Z"
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v1",
+      "code": "BOOSTERBARU",
+      "discountType": "nominal",
+      "value": 15000,
+      "minOrder": 50000,
+      "maxUses": 100,
+      "usesCount": 15,
+      "isActive": true,
+      "expiresAt": "2026-08-17T16:39:35.081Z"
+    },
+    {
+      "id": "v2",
+      "code": "SALE50",
+      "discountType": "percent",
+      "value": 10,
+      "minOrder": 30000,
+      "maxUses": 50,
+      "usesCount": 5,
+      "isActive": true,
+      "expiresAt": "2026-08-02T16:39:35.081Z"
+    }
+  ],
+  "settings": {
+    "websiteName": "Shopee Live Booster",
+    "logoUrl": "",
+    "bannerUrl": "",
+    "bannerText": "Booster Shopee Live Anda Secara Otomatis & Instan!",
+    "whatsappNumber": "6285742900949",
+    "contactEmail": "support@shopeelivebooster.com",
+    "minWithdraw": 50000,
+    "bonusReferral": 10000,
+    "minTopUp": 50000,
+    "maxTopUp": 5000000,
+    "adminFee": 0,
+    "pricing": [
+      {
+        "minViews": 50,
+        "maxViews": 99,
+        "pricePerView": 50000,
+        "duration": 0
+      },
+      {
+        "minViews": 100,
+        "maxViews": 249,
+        "pricePerView": 95000,
+        "duration": 0
+      },
+      {
+        "minViews": 250,
+        "maxViews": 499,
+        "pricePerView": 225000,
+        "duration": 0
+      },
+      {
+        "minViews": 500,
+        "maxViews": 999,
+        "pricePerView": 425000,
+        "duration": 0
+      },
+      {
+        "minViews": 1000,
+        "maxViews": 100000,
+        "pricePerView": 800000,
+        "duration": 0
+      }
+    ],
+    "durationPricing": [
+      {
+        "minutes": 30,
+        "price": 5000
+      },
+      {
+        "minutes": 60,
+        "price": 9000
+      },
+      {
+        "minutes": 120,
+        "price": 15000
+      },
+      {
+        "minutes": 180,
+        "price": 20000
+      },
+      {
+        "minutes": 300,
+        "price": 30000
+      },
+      {
+        "minutes": 480,
+        "price": 45000
+      },
+      {
+        "minutes": 720,
+        "price": 65000
+      },
+      {
+        "minutes": 1440,
+        "price": 120000
+      }
+    ],
+    "vips": {
+      "Silver": {
+        "price": 150000,
+        "discount": 5,
+        "durationDays": 30,
+        "description": "Cocok untuk pemula yang baru memulai Shopee Live",
+        "features": [
+          "Diskon checkout 5%",
+          "Silver Badge pada profil",
+          "Support standar",
+          "Cocok untuk pemula yang baru memulai Shopee Live",
+          "Dibatasi Maks 500 View Perhari",
+          "Server Umum Non Stabil"
+        ],
+        "serverType": "Public Server",
+        "maxViewsPerDay": 500,
+        "recommendation": "Untuk seller yang ingin mencoba layanan booster dengan biaya terjangkau."
+      },
+      "Gold": {
+        "price": 250000,
+        "discount": 40,
+        "durationDays": 30,
+        "description": "Sangat cocok untuk seller aktif yang melakukan live setiap hari dan membutuhkan performa maksimal.",
+        "features": [
+          "Diskon checkout 40%",
+          "Gold Badge & Profil Verified",
+          "Prioritas pemrosesan hingga 3x lebih cepat",
+          "Menggunakan Private Server (khusus member)",
+          "Server lebih stabil dan minim gangguan",
+          "View lebih cepat masuk",
+          "Penonton lebih aktif dan berpotensi melakukan checkout",
+          "Tingkat error lebih rendah dibanding server publik",
+          "Dibatasi Maks Perhari 1.000 View"
+        ],
+        "serverType": "Private Server",
+        "maxViewsPerDay": 1000,
+        "recommendation": "Sangat cocok untuk seller aktif yang melakukan live setiap hari dan membutuhkan performa maksimal."
+      },
+      "Platinum": {
+        "price": 700000,
+        "discount": 90,
+        "durationDays": 30,
+        "description": "Untuk seller profesional, affiliate, dan toko besar yang mengutamakan performa, stabilitas, serta konversi penjualan yang optimal.",
+        "features": [
+          "Diskon checkout hingga 90%",
+          "Platinum Super Badge",
+          "Personal Account Manager",
+          "Menggunakan VIP Dedicated Private Server",
+          "Prioritas tertinggi dalam antrian pesanan",
+          "Kecepatan server maksimal",
+          "View lebih stabil dan real-time",
+          "Potensi checkout lebih tinggi",
+          "Tidak mudah mengalami error atau keterlambatan",
+          "Support prioritas 24/7",
+          "Sistem Rekrutmen Member",
+          "Admin Manager",
+          "Server Unlimited Private",
+          "Unlimited Views Tanpa Dibatasi Bebas Input"
+        ],
+        "serverType": "VIP Dedicated Server",
+        "maxViewsPerDay": "Unlimited",
+        "recommendation": "Untuk seller profesional, affiliate, dan toko besar yang mengutamakan performa, stabilitas, serta konversi penjualan yang optimal."
+      }
+    },
+    "qrisList": [
+      {
+        "id": "qris_default",
+        "name": "QRIS All Payment (Gopay/OVO/DANA/ShopeePay)",
+        "qrCodeUrl": "",
+        "isActive": true
+      }
+    ],
+    "seo": {
+      "title": "Shopee Live Booster - Jasa Viewers Shopee Live Terpercaya",
+      "description": "Tingkatkan jumlah viewers live streaming Shopee secara otomatis, instan, murah, dan aman. Pembayaran saldo otomatis & QRIS manual.",
+      "keywords": "shopee live booster, viewers shopee live, tambah penonton shopee live, viewers live shopee murah"
+    },
+    "faq": [
+      {
+        "question": "Apakah aman untuk akun toko Shopee saya?",
+        "answer": "Sangat aman. Metode yang kami gunakan organic-simulated dan aman terhadap algoritma Shopee terbaru. Kami tidak membutuhkan password akun Anda."
+      },
+      {
+        "question": "Berapa lama proses mulai setelah pembayaran?",
+        "answer": "Sistem kami memproses order Anda secara otomatis. Viewer Shopee Live Anda akan mulai bertambah dalam waktu 1-5 menit setelah pembayaran terkonfirmasi."
+      },
+      {
+        "question": "Bagaimana cara kerja referral?",
+        "answer": "Sebarkan link atau kode referral unik Anda. Ketika ada member baru mendaftar menggunakan referral Anda dan melakukan transaksi order pertamanya yang berstatus Selesai, Anda akan mendapatkan saldo komisi tunai sebesar komisi referral yang dikonfigurasi admin."
+      },
+      {
+        "question": "Dapatkah saya melakukan withdraw komisi referral?",
+        "answer": "Ya, saldo komisi referral dapat ditarik langsung ke rekening Bank lokal atau e-Wallet pilihan Anda dengan minimal withdraw Rp50.000."
+      }
+    ],
+    "themeColor": {
+      "primary": "#FF5722",
+      "secondary": "#FFFFFF"
+    },
+    "firebaseVapidKey": "BCu0gtqTKWtqHj0z2MWxAtjuFTuHwg3Yo_Ns_cHnBVKmQqoDw3oVrKv_ZnKCql1TOAfnC0tU0CqqGvHzvJMFxQY",
+    "footerText": "© 2026 Shopee Live Booster. Sistem Penambah Viewers Live Streaming No. 1 di Indonesia.",
+    "copyright": "© 2026 Shopee Live Booster"
+  },
+  "sessions": {}
+}

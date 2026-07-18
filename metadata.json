@@ -1,0 +1,6 @@
+{
+  "name": "Shopee Live Booster",
+  "description": "Layanan Penambah Viewers Shopee Live Otomatis, Instan, dan Terpercaya dengan Dashboard Lengkap, Referral, dan Membership VIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
